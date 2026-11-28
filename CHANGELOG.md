@@ -4,6 +4,7 @@
 
 - [#13](https://github.com/dblock/eslint-plugin-markdown-links-unlinked/pull/13): Listed the packed archive with `tar` instead of parsing `npm pack --json`, so the packed-consumer test passes under any npm without a separate npm 12 CI job - [@dblock](https://github.com/dblock).
 - [#14](https://github.com/dblock/eslint-plugin-markdown-links-unlinked/pull/14): Upgrade `eslint-plugin-markdown-preferences` to 0.44.0 and drop its `@eslint/markdown` override - [@dblock](https://github.com/dblock).
+- [#15](https://github.com/dblock/eslint-plugin-markdown-links-unlinked/pull/15): Upgrade `eslint-plugin-prose-spellcheck` to 0.2.0 and `eslint-plugin-markdown-preferences-paragraph` to 0.3.0 and drop their `@eslint/markdown` overrides - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.1.0 (2026/11/26)

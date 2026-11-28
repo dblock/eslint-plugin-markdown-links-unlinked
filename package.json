@@ -42,20 +42,12 @@
     "c8": "^12.0.0",
     "eslint": "^10.15.0",
     "eslint-plugin-markdown-preferences": "^0.44.0",
-    "eslint-plugin-markdown-preferences-paragraph": "^0.2.0",
-    "eslint-plugin-prose-spellcheck": "^0.1.2",
+    "eslint-plugin-markdown-preferences-paragraph": "^0.3.0",
+    "eslint-plugin-prose-spellcheck": "^0.2.0",
     "npm-package-release": "0.4.0",
     "tinybench": "^6.2.5",
     "title-case": "^4.3.2",
     "yaml": "^2.9.1"
-  },
-  "overrides": {
-    "eslint-plugin-markdown-preferences-paragraph": {
-      "@eslint/markdown": "$@eslint/markdown"
-    },
-    "eslint-plugin-prose-spellcheck": {
-      "@eslint/markdown": "$@eslint/markdown"
-    }
   },
   "repository": {
     "type": "git",

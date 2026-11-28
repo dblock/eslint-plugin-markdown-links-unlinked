@@ -18,7 +18,7 @@ The entry point is `src/index.js`, the rule is `src/rules/no-unlinked-pages.js`,
 
 ## Setup and Validation
 
-Use Node.js `26.13.0` from `.nvmrc`. The package supports Node.js `^22.13.0 || >=24.0.0`, ESLint `^9.39.0 || ^10.0.0`, and `@eslint/markdown` `^8.0.0 || ^9.0.0`. Development uses `@eslint/markdown` 9 with root `overrides` only for development documentation plugins whose peers lack 9; remove each once its peer range includes 9 and never override this plugin's own peers. Verify current stable releases when updating dependencies.
+Use Node.js `26.13.0` from `.nvmrc`. The package supports Node.js `^22.13.0 || >=24.0.0`, ESLint `^9.39.0 || ^10.0.0`, and `@eslint/markdown` `^8.0.0 || ^9.0.0`. Development uses `@eslint/markdown` 9 without root `overrides`; add one only for a development documentation plugin whose peers lack the development version, remove it once its peer range catches up, and never override this plugin's own peers. Verify current stable releases when updating dependencies.
 
 Run `npm ci`, `npm test`, `npm run lint`, and `npm run package:check` (already included in `npm test`) before every commit and push; use `npm run test:coverage` for coverage and aim close to 100% of runtime code with meaningful tests. Validate the real `npm pack` archive in a temporary consumer when packaging or exports change; `PACKAGE_ARCHIVE` selects an existing archive and an empty value means fresh packing.
 
