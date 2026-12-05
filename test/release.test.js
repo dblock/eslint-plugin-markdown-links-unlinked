@@ -56,6 +56,6 @@ test("the release configuration publishes the validated archive and prepares the
   assert.equal(JSON.parse(await project.remoteFile("master", "package.json")).version, "0.1.1");
   const archive = await readFile(project.publisher.archive(manifest.name, released));
   assert.deepEqual(archive, await readFile(project.host.archive(manifest.name, released)));
-  assert.deepEqual(archive, await readFile(join(project.artifacts, result.artifact.filename)));
+  assert.deepEqual(archive, await readFile(join(project.artifacts, result.artifacts[0].filename)));
   assert.equal(await project.git("status", "--porcelain"), "");
 });

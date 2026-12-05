@@ -21,14 +21,14 @@ jobs:
       matrix:
         entry:
           - { node: "22.13.0", eslint: "9.39.5", js: "9.39.5", markdown: "8.0.3" }
-          - { node: "22.13.0", eslint: "10.15.0", js: "10.0.1", markdown: "9.0.0" }
-          - { node: "26.13.0", eslint: "9.39.5", js: "9.39.5", markdown: "9.0.0" }
-          - { node: "26.13.0", eslint: "10.15.0", js: "10.0.1", markdown: "8.0.3" }
+          - { node: "22.13.0", eslint: "10.16.0", js: "10.0.1", markdown: "9.0.0" }
+          - { node: "26.13.1", eslint: "9.39.5", js: "9.39.5", markdown: "9.0.0" }
+          - { node: "26.13.1", eslint: "10.16.0", js: "10.0.1", markdown: "8.0.3" }
     steps:
       - name: Check Out Source
         uses: actions/checkout@v7.0.1
       - name: Set Up Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.entry.node }}
           cache: npm
@@ -46,7 +46,7 @@ jobs:
       - name: Check Out Source
         uses: actions/checkout@v7.0.1
       - name: Set Up Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -66,12 +66,12 @@ jobs:
     strategy:
       matrix:
         entry:
-          - { node: "26.13.0", eslint: "10.15.0" }
+          - { node: "26.13.1", eslint: "10.16.0" }
     steps:
       - name: Check Out Source
         uses: actions/checkout@v7.0.1
       - name: Set Up Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.entry.node }}
           cache: npm
