@@ -4,7 +4,7 @@ Read [Design](DESIGN.md) and [Automated Contributor Instructions](AGENTS.md) fir
 
 ## Setup and Validation
 
-Use Node.js `26.13.0` from `.nvmrc` for development and npm. The package supports Node.js `^22.13.0 || >=24.0.0`, ESLint `^9.39.0 || ^10.0.0`, and `@eslint/markdown` `^8.0.0 || ^9.0.0`. Documentation spelling tools require Node.js 22.18 on the 22.x line or Node.js 24 or later. Verify and prefer current stable releases when selecting or updating dependencies while preserving supported-runtime compatibility.
+Use Node.js `26.13.1` from `.nvmrc` for development and npm. The package supports Node.js `^22.13.0 || >=24.0.0`, ESLint `^9.39.0 || ^10.0.0`, and `@eslint/markdown` `^8.0.0 || ^9.0.0`. Documentation spelling tools require Node.js 22.18 on the 22.x line or Node.js 24 or later. Verify and prefer current stable releases when selecting or updating dependencies while preserving supported-runtime compatibility.
 
 ```sh
 npm ci
