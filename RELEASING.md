@@ -1,6 +1,6 @@
 # Releasing
 
-Releases are published by GitHub Actions through npm Trusted Publishing, using [npm-package-release](https://github.com/dblock/npm-package-release) `0.4.0` (the exact development dependency) and its reusable workflow at the matching `v0.4.0` tag, called from [`.github/workflows/release.yml`](.github/workflows/release.yml). No npm token is stored anywhere. Publication, tags, GitHub Releases, authentication, trusted-publisher setup, and repository protection changes each require explicit authorization; this document does not grant it.
+Releases are published by GitHub Actions through npm Trusted Publishing, using [npm-package-release](https://github.com/dblock/npm-package-release) `0.6.0` (the exact development dependency) and its reusable workflow at the matching `v0.6.0` tag, called from [`.github/workflows/release.yml`](.github/workflows/release.yml). No npm token is stored anywhere. Publication, tags, GitHub Releases, authentication, trusted-publisher setup, and repository protection changes each require explicit authorization; this document does not grant it.
 
 ## Setup Once
 
@@ -68,7 +68,7 @@ gh release view vX.Y.Z --repo dblock/eslint-plugin-markdown-links-unlinked
 
 ## Recovery
 
-Never overwrite a published version or move a release tag. Before retrying a failed or ambiguous run, download its retained artifacts and inspect the registry, remote tags, and GitHub Release, following npm-package-release's [recovery guide](https://github.com/dblock/npm-package-release/blob/v0.4.0/docs/recovery.md); a retry reconciles completed steps rather than repeating publication.
+Never overwrite a published version or move a release tag. Before retrying a failed or ambiguous run, download its retained artifacts and inspect the registry, remote tags, and GitHub Release, following npm-package-release's [recovery guide](https://github.com/dblock/npm-package-release/blob/v0.6.0/docs/recovery.md); a retry reconciles completed steps rather than repeating publication.
 
 ## Testing the Release Configuration
 
